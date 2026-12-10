@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## 4.8.1 - 2026-12-10
+
+### Security
+- The plugin now allows `nesbot/carbon` 3.15.2, which fixes GHSA-5m4p-gmwq-gpww and GHSA-2v85-79j8-g549. Before, it required Carbon 2, which has no fix. Run `composer update nesbot/carbon` to get it. Carbon 3 needs PHP 8.1 or later.
+
 ## 4.8.0 - 2026-11-27
 
 ### Changed
