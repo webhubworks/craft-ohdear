@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## 4.8.2 - 2026-12-23
+
+### Security
+- Updated the bundled `axios` to 0.36.0, which fixes GHSA-26pv-57r2-4g6r (CVE-2026-144616).
+
 ## 4.8.1 - 2026-12-10
 
 ### Security
