@@ -10,7 +10,7 @@
     "build": "vite build && OHDEAR_ENTRY=OhDearWidget vite build"
   },
   "dependencies": {
-    "axios": "^0.35.0",
+    "axios": "^0.36.0",
     "dayjs": "^1.8.16",
     "floating-vue": "^5.4.0",
     "humanize-duration": "^3.22.0",
